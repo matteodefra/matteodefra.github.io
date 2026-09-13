@@ -8,7 +8,7 @@ image = "/assets/about/output/basic-plot.svg"
 <div style="height: 40px;"></div>
 ~~~
 
-PhD student in Computer Science at University of Geneva. Feel free to reach me out at _name.0598 "at" gmail.com_ and have a look at my Github and LinkedIn page!
+PhD student in Computer Science at University of Geneva. Feel free to reach me out at _matteo0598 "at" gmail.com_ and have a look at my Github and LinkedIn page!
 
 ~~~
 <p align="center" width="100%">
