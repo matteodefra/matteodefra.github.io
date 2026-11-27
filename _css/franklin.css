@@ -378,3 +378,44 @@ code {
   -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
 }
+
+
+
+/* ==================================================================
+    PUBLICATION AND RESEARCH CARDS
+================================================================== */
+
+.card-list { display: flex; flex-direction: column; gap: 14px; margin: 1em 0 2em; }
+
+.card {
+  border: 1px solid #e3e6ea;
+  border-left: 5px solid #4c9cf1;
+  border-radius: 0 10px 10px 0;
+  padding: 14px 18px;
+  background: #fff;
+  transition: box-shadow .15s, transform .15s;
+}
+.card:hover { box-shadow: 0 4px 14px rgba(0,0,0,.08); transform: translateY(-1px); }
+
+.card-title   { font-weight: 700; line-height: 1.3em; }
+.card-authors { font-size: var(--small); color: #555; margin: 4px 0; }
+.card-authors b { color: var(--text-color); }
+.card-meta    { font-size: var(--small); color: #777; }
+.card-text    { font-size: var(--small); margin: 8px 0 0; line-height: 1.45em; }
+
+.tag {
+  display: inline-block; font-size: 12px; padding: 1px 8px; margin-right: 6px;
+  border-radius: 10px; background: #eef3f5; color: #3b6f9e;
+}
+.tag.new  { background: #e6f6ea; color: #23803c; }
+.tag.wip  { background: #fff4e0; color: #a86400; }
+
+.card-links { margin-top: 10px; font-size: var(--small); }
+.card-links a {
+  display: inline-block; margin-right: 8px; padding: 2px 10px;
+  border: 1px solid #c9d6e2; border-radius: 6px;
+}
+.card-links a:hover { background: #eef3f5; }
+
+.card details { margin-top: 8px; font-size: var(--small); }
+.card summary { cursor: pointer; color: #005bc2; }

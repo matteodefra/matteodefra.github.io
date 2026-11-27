@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/css/franklin.css">
+  <!-- <link href="/css/style.css" rel="stylesheet" type="text/css"> -->
+  <link href="/css/col.css" rel="stylesheet" media="screen and (min-width: 630px)" type="text/css">
+   <title>Agentic AI</title>  
+</head>
+<body>
+
+<!-- {{isnotpage index}} -->
+<div class="franklin-content" style="margin-top: 1.5em; display: flex; justify-content: space-between; align-items: center;">
+    <div>
+        <a href="/"><b>Home</b></a>
+    </div>
+
+    <div style="display: flex; gap: 1.5em;">
+        <a href="/about/"><b>About</b></a>
+        <a href="/publications/"><b>Publications</b></a>
+        <a href="/airesearch/"><b>Agentic AI</b></a>
+    </div>
+</div>
+<!-- {{end}} -->
+<!-- Content appended here --><div class="franklin-content">
+<h1 id="agentic_ai"><a href="#agentic_ai" class="header-anchor">Agentic AI</a></h1>
+<p>AI tools are now strong enough to help with research. Here I list manuscripts that I develop with them. Each entry has a short description, and links to code and manuscript.</p>
+
+<div class="card-list">
+
+    <div class="card">
+    <span class="tag wip">In preparation</span><span class="tag">quant-ph</span>
+    <div class="card-title">Peaks reveal structure: a sharp purity–fidelity bound and exact sampling for third-level phase circuits</div>
+    <div class="card-meta">Manuscript in preparation for <i>Quantum</i> · 2026</div>
+    <p class="card-text">
+        Peaked quantum circuits are a proposed route to verifiable quantum advantage.
+        But the structure that makes a circuit peaked may also make it easy to simulate
+        on a classical computer. This work studies that conflict for circuits made of
+        Clifford gates and one diagonal third-level Clifford gate (products of T,
+        controlled-S and CCZ). The main tool is a symmetric trilinear form over F₂,
+        taken from the phase polynomial of the diagonal gate.
+    </p>
+    <p class="card-text">
+        Results: (1) a sharp purity–fidelity bound with exponent 3, while general
+        pure states only give exponent 4; (2) an algorithm that finds a subspace
+        where the form vanishes, in polynomial expected time; (3) exact classical
+        sampling in polynomial space under several conditions; (4) limits: the method
+        handles a logarithmic number of extra CCZ gates, and fails for degree-four
+        phases. Numerical tests (n ≤ 5, and n = 128 for recovery) agree with the theorems.
+    </p>
+    <div class="card-links">
+        <a href="https://github.com/matteodefra/multipeaked">Code</a>
+    </div>
+    </div>
+
+</div>
+
+<footer>
+    <a href="https://franklinjl.org/">
+    <img style="float:right;width:1.8em;" src="/assets/franklin.svg" alt="Franklin Logo">
+    </a>
+
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Septimia Zenobia. Last modified: November 27, 2026.
+    <br>
+    Website built with <a href="https://github.com/JuliaDocs/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+</footer>
+</div><!-- CONTENT ENDS HERE -->
+    
+    
+  </body>
+</html>

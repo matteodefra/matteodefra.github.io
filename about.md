@@ -14,6 +14,7 @@ PhD student in Computer Science at University of Geneva. Feel free to reach me o
 <p align="center" width="100%">
   <a href="https://github.com/matteodefra"><img class="logo" src="/assets/github.png" width="50px"></a>
   <a href="https://www.linkedin.com/in/matteo-de-francesco-511963152/"><img class="logo" src="/assets/linkedin.png" width="50px"></a>
+  <a href="https://scholar.google.com/citations?user=JCskSGIAAAAJ&hl=en"><img class="logo" src="/assets/googlescholar.png" width="50px"></a>
 </p>
 ~~~
 
