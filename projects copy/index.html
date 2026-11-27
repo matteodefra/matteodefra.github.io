@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/css/franklin.css">
+  <!-- <link href="/css/style.css" rel="stylesheet" type="text/css"> -->
+  <link href="/css/col.css" rel="stylesheet" media="screen and (min-width: 630px)" type="text/css">
+   <title>Projects</title>  
+</head>
+<body>
+
+<!-- {{isnotpage index}} -->
+<div class="franklin-content" style="margin-top: 1.5em; display: flex; justify-content: space-between; align-items: center;">
+    <div>
+        <a href="/"><b>Home</b></a>
+    </div>
+
+    <div style="display: flex; gap: 1.5em;">
+        <a href="/about/"><b>About</b></a>
+        <a href="/publications/"><b>Publications</b></a>
+    </div>
+</div>
+<!-- {{end}} -->
+<!-- Content appended here --><div class="franklin-content">
+<h1 id="projects"><a href="#projects" class="header-anchor">Projects</a></h1>
+<p>Here you can find my projects developed for the different M.Sc. courses and also for my personal experience during my spare time.</p>
+<h2 id="quadratic_disjoint_simplices"><a href="#quadratic_disjoint_simplices" class="header-anchor">Quadratic Disjoint Simplices</a></h2>
+<p>Source: <a href="https://github.com/matteodefra/Quadratic_disjoint_simplices">Github</a></p>
+<p><img src="/assets/project_pics/quadratic.png" alt="Quadratic" /></p>
+<p>Computational Mathematics and Optimization course. I first developed a theoretical analysis of the ADAGRAD algorithm with its convergence properties, then based on these I implemented a solver from scratch to find the minimum of a quadratic objective function subject to disjoint simplices constraint.</p>
+<p>The picture above show exactly a simple 3D illustration of what we mean: a paraboloid function &quot;cut&quot; by different hyperplanes, depending on the variables involved in the simplex.</p>
+<hr />
+<h2 id="parallel_boruvka"><a href="#parallel_boruvka" class="header-anchor">Parallel Boruvka</a></h2>
+<p>Source: <a href="https://github.com/matteodefra/Parallel_Boruvka">GitHub</a></p>
+<p><img src="/assets/project_pics/boruvka.png" alt="Boruvka" /> <em>Credits: <a href="https://upload.wikimedia.org/wikipedia/commons/d/d2/Minimum_spanning_tree.svg">here</a></em></p>
+<p>Parallel and Distributed System course. A parallel implementation of the ”Boruvka algorithm”, for finding the Minimum Spanning Tree of a given graph. I studied topics from the original paper, and I exploited also an ad hoc data structure to deal with this kind of problem, known as ”Disjoint Sets”. I exploited the C&#43;&#43; language and its basic functionalities</p>
+<hr />
+<h2 id="ispr_assignments"><a href="#ispr_assignments" class="header-anchor">ISPR assignments</a></h2>
+<p>Source: <a href="https://github.com/matteodefra/ISPR_assignments">GitHub</a></p>
+<p><img src="/assets/project_pics/vae.png" alt="ISPR" /> <em>Credits: <a href="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Reparameterized_Variational_Autoencoder.png/300px-Reparameterized_Variational_Autoencoder.png">here</a></em></p>
+<p>Assignments for the course &quot;Intelligent Systems for Pattern Recognition&quot;. The picture resumes the 4 different topics treated in the assignments:</p>
+<ul>
+<li><p>Analysis of a time series, study of stationarity/nonstationarity and fitting of an ARMA model;</p>
+</li>
+<li><p>Implementation of a Bayesian Network from scratch with relative Conditional Probability Tables and implementation of ancestral sampling over it;</p>
+</li>
+<li><p>Implementation of a shallow and deep autoencoder with layerwise pretraining and optional finetuning. On the trained autoencoder, latent space interpolation and gradient ascent manifold assumption were tested;</p>
+</li>
+<li><p>Review of the paper &quot;Trust Region Policy Optimization&quot; in the context of Reinforcement Learning, prepared a small presentation to capture the key aspects of it.</p>
+</li>
+</ul>
+<p>Everything was implemented in Python language through the use of notebooks</p>
+<hr />
+<h2 id="goemotions"><a href="#goemotions" class="header-anchor">GoEmotions</a></h2>
+<p>Source: <a href="https://github.com/matteodefra/GoEmotions">GitHub</a></p>
+<p><img src="/assets/project_pics/bert.png" alt="BERT" /> <em>Credits: &#91;here&#93;&#40;https://cdn-images-1.medium.com/max/1500/1</em>g1KBCVCITjrd9IJ7AyFqdw.png&#41;*</p>
+<p>Exploited different BERT based models for a sentiment analysis task over the GoEmotions dataset.</p>
+<hr />
+<h2 id="csrae"><a href="#csrae" class="header-anchor">CSRAE</a></h2>
+<p>Source: <a href="https://github.com/matteodefra/csrae">GitHub</a></p>
+<p><img src="/assets/project_pics/csrae.png" alt="CSRAE" /> <em>Credits: <a href="https://bookdown.org/phamtrongthang123/notebookCEVAE/imgs/2020-04-12-10-49-37.png">here</a></em></p>
+<p>Implementation of a Cauchy-Schwarz Regularized Autoencoder. Following the paper from <a href="https://arxiv.org/pdf/2101.02149.pdf">arxiv</a>, I implemented a variational autoencoder based on the Cauchy-Schwarz divergence, exploiting the PyTorch library. The more versatility of the divergence allows for the use of more complex priors like a gaussian mixture models against the normal gaussian used.</p>
+<hr />
+<h2 id="smartpark"><a href="#smartpark" class="header-anchor">SmartPark</a></h2>
+<p>Source: <a href="https://github.com/matteodefra/SmartPark">Github</a></p>
+<p><img src="/assets/project_pics/smartpark.png" alt="Smartpark" /></p>
+<p>I developed an intelligent Smart park for bycicles using the different IoT protocol stack. The aim was to synchronize locks intelligently through the use of sensors located above the parking spots. The sensors were programmed using the C language, exploiting the connection at the IPv6 layer, having two different purpose: locking and logging. The server was implemented in Python, receiving data from the CoAP sensors &#40;locking&#41; and MQTT sensors &#40;logging&#41;.</p>
+<hr />
+<h3 id="stay_tuned_for_incoming_projects"><a href="#stay_tuned_for_incoming_projects" class="header-anchor">Stay tuned for incoming projects&#33;</a></h3>
+<footer>
+    <a href="https://franklinjl.org/">
+    <img style="float:right;width:1.8em;" src="/assets/franklin.svg" alt="Franklin Logo">
+    </a>
+
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Septimia Zenobia. Last modified: November 27, 2026.
+    <br>
+    Website built with <a href="https://github.com/JuliaDocs/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+</footer>
+</div><!-- CONTENT ENDS HERE -->
+    
+    
+  </body>
+</html>
